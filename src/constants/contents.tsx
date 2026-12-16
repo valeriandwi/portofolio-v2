@@ -102,7 +102,7 @@ export interface FeaturedWork {
   title: string;
   stack: StackItem[];
   tags: string[];
-  shot?: ImageAsset & { illustrative?: boolean };
+  shot?: ImageAsset;
   description: string;
   result: string;
 }
@@ -122,10 +122,9 @@ export const featuredWorks: FeaturedWork[] = [
     tags: ["Code review", "UAT"],
     shot: {
       src: "/work/pasarpolis.webp",
-      alt: "Illustrative insurance claims dashboard (recreated with sample data; the real app is internal)",
-      width: 1628,
-      height: 960,
-      illustrative: true,
+      alt: "Blurred placeholder of an insurance platform screen; the real screens are confidential",
+      width: 1600,
+      height: 1000,
     },
     description:
       "Helped initiate and build the platform replacing the existing CARE Insurance system.",
@@ -183,10 +182,9 @@ export const featuredWorks: FeaturedWork[] = [
     tags: ["KPI and HR dashboards", "Helpdesk", "Team training"],
     shot: {
       src: "/work/mayora.webp",
-      alt: "Illustrative KPI and helpdesk dashboard (recreated with sample data; the real app is internal)",
-      width: 1628,
-      height: 960,
-      illustrative: true,
+      alt: "Blurred placeholder of a KPI dashboard; the real screens are confidential",
+      width: 1600,
+      height: 1000,
     },
     description:
       "Built company portals and KPI, HR, Sales and Helpdesk dashboards.",
