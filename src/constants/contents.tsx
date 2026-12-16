@@ -102,7 +102,6 @@ export interface FeaturedWork {
   title: string;
   stack: StackItem[];
   tags: string[];
-  /** No screenshot yet: the card shows a neutral placeholder block in the same frame. */
   shot?: ImageAsset;
   description: string;
   result: string;
@@ -121,7 +120,12 @@ export const featuredWorks: FeaturedWork[] = [
       { icon: "docker", label: "Docker" },
     ],
     tags: ["Code review", "UAT"],
-    // TODO(owner): add a screenshot (public/work/pasarpolis.webp) if one can be shown.
+    shot: {
+      src: "/work/pasarpolis.webp",
+      alt: "Blurred placeholder of an insurance platform screen; the real screens are confidential",
+      width: 1600,
+      height: 1000,
+    },
     description:
       "Helped initiate and build the platform replacing the existing CARE Insurance system.",
     result:
@@ -176,7 +180,12 @@ export const featuredWorks: FeaturedWork[] = [
       { icon: "javascript", label: "JavaScript" },
     ],
     tags: ["KPI and HR dashboards", "Helpdesk", "Team training"],
-    // TODO(owner): add a screenshot (public/work/mayora.webp) if one can be shown.
+    shot: {
+      src: "/work/mayora.webp",
+      alt: "Blurred placeholder of a KPI dashboard; the real screens are confidential",
+      width: 1600,
+      height: 1000,
+    },
     description:
       "Built company portals and KPI, HR, Sales and Helpdesk dashboards.",
     result:
