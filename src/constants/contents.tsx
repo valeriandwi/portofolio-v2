@@ -30,8 +30,8 @@ export const navLinks = [
 ];
 
 export const heroStats = [
-  { value: "6+", label: "Years building for the web", dark: true },
-  { value: "4", label: "Companies, from FMCG to insurance", dark: false },
+  { value: "6+", label: "Years professional", dark: true },
+  { value: "4", label: "Own products live", dark: false },
 ];
 
 export const ownership = [
