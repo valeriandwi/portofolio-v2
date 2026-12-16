@@ -37,8 +37,8 @@ const Nav = () => {
           <span>{profile.location}</span>
         </div>
         <div>
-          <span>Available for</span>
-          <span>new roles</span>
+          <span>{profile.availability}</span>
+          <span>{profile.timezone}</span>
         </div>
       </div>
       <button

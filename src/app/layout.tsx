@@ -10,25 +10,22 @@ const interTight = Inter_Tight({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.SITE_URL as string),
+  metadataBase: new URL(process.env.SITE_URL ?? "https://valeriandwi.my.id"),
   authors: {
     name: "Valerian Dwi Purnomo",
   },
-  title: "Valerian Dwi Purnomo: Frontend Developer",
+  title: "Valerian Dwi Purnomo: Software Engineer",
   description:
-    "Valerian Dwi Purnomo, Frontend Developer in Jakarta building enterprise-scale React and Next.js applications.",
+    "Valerian Dwi Purnomo, Software Engineer in Jakarta building enterprise-scale React and Next.js applications.",
   keywords: [
-    "frontend development",
+    "software engineer",
+    "frontend engineer",
     "React developer",
     "Next.js",
-    "web development tutorials",
-    "UI/UX design",
-    "JavaScript frameworks",
-    "Chakra UI",
-    "Zustand state management",
-    "web performance optimization",
-    "responsive design",
-    "JavaScript best practices",
+    "TypeScript",
+    "Go",
+    "PostgreSQL",
+    "Jakarta",
     "Valerian Dwi Purnomo",
   ],
   verification: { google: process.env.VERIFICATION_CODE_GOOGLE_SEARCH },
@@ -75,7 +72,7 @@ export default function RootLayout({
       <body>
         {/* sections start hidden and are revealed by script, so show them when script is off */}
         <noscript>
-          <style>{`.reveal{opacity:1;transform:none}.card{--p:1}`}</style>
+          <style>{`.reveal{opacity:1;transform:none}`}</style>
         </noscript>
         <Analytics />
         {children}

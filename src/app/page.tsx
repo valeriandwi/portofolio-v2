@@ -2,6 +2,8 @@ import AboutMe from "@/features/AboutMe";
 import Contact from "@/features/Contact";
 import Introduction from "@/features/Introduction";
 import Projects from "@/features/Projects";
+import SideProjects from "@/features/Projects/SideProjects";
+import TechnologyStacks from "@/features/Projects/TechnologyStacks";
 import WorkExperience from "@/features/WorkExperience";
 
 export default function Home() {
@@ -9,9 +11,11 @@ export default function Home() {
     <>
       <Introduction />
       <main>
-        <AboutMe />
-        <WorkExperience />
         <Projects />
+        <WorkExperience />
+        <AboutMe />
+        <SideProjects />
+        <TechnologyStacks />
       </main>
       <Contact />
     </>

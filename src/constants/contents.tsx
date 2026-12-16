@@ -8,11 +8,11 @@ import {
 
 export const profile = {
   name: "Valerian Dwi Purnomo",
-  role: "Frontend Developer",
+  role: "Software Engineer",
   location: "Jakarta, Indonesia",
   email: "valerian.dwi.p@gmail.com",
-  phone: "+62 896 6599 9991",
-  phoneHref: "tel:+6289665999991",
+  availability: "Open to new roles",
+  timezone: "WIB, UTC+7",
   website: "https://valeriandwi.my.id",
   websiteLabel: "valeriandwi.my.id",
   linkedin: "https://www.linkedin.com/in/valeriandwi",
@@ -21,17 +21,18 @@ export const profile = {
 };
 
 export const navLinks = [
-  { href: "#about", label: "About" },
-  { href: "#experience", label: "Experience" },
   { href: "#work", label: "Work" },
+  { href: "#experience", label: "Experience" },
+  { href: "#about", label: "About" },
   { href: "#side-projects", label: "Projects" },
   { href: "#skills", label: "Skills" },
   { href: "#contact", label: "Contact" },
 ];
 
 export const heroStats = [
-  { value: "6+", label: "Years building for the web", dark: true },
-  { value: "4", label: "Companies, from FMCG to insurance", dark: false },
+  { value: "6+", label: "Years building for the web" },
+  // Live today: Hiraka POS, Bloop & Beans and the two cattery sites (all linked under Projects).
+  { value: "4", label: "Own products shipped and live" },
 ];
 
 export const ownership = [
@@ -96,23 +97,21 @@ export const experiences: {
 ];
 
 export interface FeaturedWork {
-  tone: "c1" | "c2" | "c3" | "c4";
   company: string;
-  role: string;
   period: string;
   title: string;
   stack: StackItem[];
   tags: string[];
+  /** No screenshot yet: the card shows a neutral placeholder block in the same frame. */
   shot?: ImageAsset;
   description: string;
   result: string;
 }
 
+// TODO(owner): every `result` is a real claim from the CV but has no number. Add a measurable one (build time, load time, users).
 export const featuredWorks: FeaturedWork[] = [
   {
-    tone: "c1",
     company: "Pasarpolis Indonesia",
-    role: "Senior Software Engineer",
     period: "2026",
     title: "New Insurance Platform",
     stack: [
@@ -122,15 +121,14 @@ export const featuredWorks: FeaturedWork[] = [
       { icon: "docker", label: "Docker" },
     ],
     tags: ["Code review", "UAT"],
+    // TODO(owner): add a screenshot (public/work/pasarpolis.webp) if one can be shown.
     description:
       "Helped initiate and build the platform replacing the existing CARE Insurance system.",
     result:
       "Led the frontend refactor from Create React App to Vite, speeding up the site and its CI/CD builds and deploys.",
   },
   {
-    tone: "c2",
     company: "PT. Inti Corpora Teknologi",
-    role: "Frontend Developer",
     period: "2022 to 2026",
     title: "BNI Customer Hub",
     stack: [
@@ -145,14 +143,12 @@ export const featuredWorks: FeaturedWork[] = [
       height: 555,
     },
     description:
-      "Designed and developed the Customer Hub web application and its Back Office, turning business and user requirements into scalable frontend solutions.",
+      "Designed and developed the Customer Hub web application and its Back Office.",
     result:
       "Took features from business requirements through SIT, UAT, production and post-release support.",
   },
   {
-    tone: "c3",
     company: "PT. Inti Corpora Teknologi",
-    role: "Frontend Developer",
     period: "2022 to 2026",
     title: "IFG Life Financial Dashboard",
     stack: [
@@ -172,9 +168,7 @@ export const featuredWorks: FeaturedWork[] = [
       "Delivered with QA, backend engineers and business analysts to keep releases stable and on time.",
   },
   {
-    tone: "c4",
     company: "PT. Mayora Indah Tbk",
-    role: "Frontend Web Developer",
     period: "2019 to 2022",
     title: "Internal Business Platforms",
     stack: [
@@ -182,8 +176,9 @@ export const featuredWorks: FeaturedWork[] = [
       { icon: "javascript", label: "JavaScript" },
     ],
     tags: ["KPI and HR dashboards", "Helpdesk", "Team training"],
+    // TODO(owner): add a screenshot (public/work/mayora.webp) if one can be shown.
     description:
-      "Built company portals and KPI, HR, Sales and Helpdesk dashboards, along with management and operational systems.",
+      "Built company portals and KPI, HR, Sales and Helpdesk dashboards.",
     result:
       "Wrote React.js and JavaScript documentation and training material to help the team adopt it.",
   },
@@ -199,6 +194,25 @@ export interface SideProject {
 }
 
 export const sideProjects: SideProject[] = [
+  {
+    label: "Founder",
+    title: "Bloop & Beans",
+    description:
+      "My own pet-portrait shop: a storefront with online checkout and shipping, built and run end to end.",
+    stack: [
+      { icon: "nextdotjs", label: "Next.js" },
+      { icon: "go", label: "Go" },
+      { icon: "postgresql", label: "PostgreSQL" },
+      { icon: "docker", label: "Docker" },
+    ],
+    image: {
+      src: "/work/bloop-beans.webp",
+      alt: "Bloop & Beans shop home page with its hand-painted pet sticker",
+      width: 1440,
+      height: 900,
+    },
+    link: { href: "https://bloopbeans.my.id", label: "Visit site" },
+  },
   {
     label: "Tech Lead",
     title: "Hiraka POS",
@@ -220,59 +234,6 @@ export const sideProjects: SideProject[] = [
     link: {
       href: "https://play.google.com/store/apps/details?id=com.hiraka.pos&hl=en",
       label: "Google Play",
-    },
-  },
-  {
-    label: "Fullstack",
-    title: "Bloop & Beans",
-    description:
-      "Custom pet portrait and keychain shop. Customers order and pay online and approve a sketch on WhatsApp. The owner runs products, orders, inventory, invoices and profit from an admin.",
-    stack: [
-      { icon: "nextdotjs", label: "Next.js" },
-      { icon: "go", label: "Go" },
-      { icon: "postgresql", label: "PostgreSQL" },
-      { icon: "docker", label: "Docker" },
-    ],
-    image: {
-      src: "/work/bloop-beans.webp",
-      alt: "Bloop & Beans hero with a hand-painted pet portrait sticker",
-      width: 783,
-      height: 833,
-    },
-    link: { href: "https://bloopbeans.my.id", label: "Visit site" },
-  },
-  {
-    label: "Machine learning",
-    title: "Emotion Recognition",
-    description:
-      "CNN model that reads emotions from facial expressions, built for a mood-based music recommender.",
-    stack: [
-      { icon: "javascript", label: "JavaScript" },
-      { icon: "python", label: "Python" },
-    ],
-    image: {
-      src: "/work/emotion-recognition.webp",
-      alt: "Emotion recognition model drawing a box around a face and labelling it neutral",
-      width: 750,
-      height: 404,
-      position: "20% 0",
-    },
-    link: {
-      href: "https://github.com/valeriandwi/mood-based-music-recommendation",
-      label: "View on GitHub",
-    },
-  },
-  {
-    label: "Landing page",
-    title: "Solvo Studio",
-    description: "Landing page for a software house.",
-    stack: [{ icon: "react", label: "React" }],
-    image: {
-      src: "/work/solvo-studio.webp",
-      alt: "Solvo Studio landing page hero",
-      width: 688,
-      height: 318,
-      position: "0 0",
     },
   },
   {

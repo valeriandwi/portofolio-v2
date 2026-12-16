@@ -1,13 +1,12 @@
 import Image from "next/image";
 import Reveal from "@/components/ui/reveal";
+import SectionLabel from "@/components/ui/section-label";
 import { experiences } from "@/constants/contents";
 
 const WorkExperience = () => {
   return (
     <section className="companies wrap" id="experience">
-      <Reveal>
-        <h2 className="h2">Experience</h2>
-      </Reveal>
+      <SectionLabel n={2}>Experience</SectionLabel>
       <Reveal className="grid4">
         {experiences.map(({ period, company, role, logo }) => (
           <div className="co" key={company}>
