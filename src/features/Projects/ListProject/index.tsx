@@ -33,17 +33,22 @@ const ListProject = ({
           {result}
         </p>
       </div>
-      <figure className="case__shot">
-        {shot && (
-          <Image
-            src={shot.src}
-            alt={shot.alt}
-            width={shot.width}
-            height={shot.height}
-            sizes="(max-width: 820px) 100vw, 46vw"
-          />
+      <div className="case__media">
+        <figure className="case__shot">
+          {shot && (
+            <Image
+              src={shot.src}
+              alt={shot.alt}
+              width={shot.width}
+              height={shot.height}
+              sizes="(max-width: 820px) 100vw, 46vw"
+            />
+          )}
+        </figure>
+        {shot?.illustrative && (
+          <p className="label">Illustrative — internal app, recreated with sample data</p>
         )}
-      </figure>
+      </div>
     </article>
   );
 };
