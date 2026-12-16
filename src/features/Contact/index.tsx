@@ -1,15 +1,21 @@
 import { ArrowRight } from "@/components/ui/icons";
+import SectionLabel from "@/components/ui/section-label";
 import { profile } from "@/constants/contents";
 
 const Contact = () => {
   return (
     <footer className="site-footer" id="contact">
       <div className="foot wrap">
-        <h2>Let&apos;s build something real</h2>
+        <div className="foot__lead">
+          <SectionLabel n={6}>Contact</SectionLabel>
+          <p className="foot__title">Let&apos;s build something real</p>
+          <p className="foot__avail">
+            {profile.availability} · {profile.location} · {profile.timezone}
+          </p>
+        </div>
         <div>
-          <p className="label">Contact</p>
+          <p className="label">Email</p>
           <a href={`mailto:${profile.email}`}>{profile.email}</a>
-          <a href={profile.phoneHref}>{profile.phone}</a>
         </div>
         <div>
           <p className="label">Find me</p>
@@ -23,7 +29,6 @@ const Contact = () => {
           <a href={profile.cv} download>
             Download CV (PDF)
           </a>
-          <span className="foot__place">{profile.location}</span>
         </div>
         <div>
           <a className="btn" href={`mailto:${profile.email}`}>

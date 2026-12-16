@@ -1,14 +1,13 @@
 import Image from "next/image";
 import { ArrowUpRight, StackList } from "@/components/ui/icons";
 import Reveal from "@/components/ui/reveal";
+import SectionLabel from "@/components/ui/section-label";
 import { sideProjects } from "@/constants/contents";
 
 const SideProjects = () => {
   return (
     <section className="side wrap" id="side-projects">
-      <Reveal>
-        <h2 className="h2">Side Projects</h2>
-      </Reveal>
+      <SectionLabel n={4}>Side Projects</SectionLabel>
       <Reveal className="side__grid">
         {sideProjects.map(
           ({ label, title, description, stack, image, link }) => (

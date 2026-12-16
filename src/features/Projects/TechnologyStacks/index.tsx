@@ -1,13 +1,12 @@
 import { TechIcon } from "@/components/ui/icons";
 import Reveal from "@/components/ui/reveal";
+import SectionLabel from "@/components/ui/section-label";
 import { skillRows } from "@/constants/contents";
 
 const TechnologyStacks = () => {
   return (
     <section className="skills wrap" id="skills">
-      <Reveal>
-        <h2 className="h2">Skills</h2>
-      </Reveal>
+      <SectionLabel n={5}>Skills</SectionLabel>
       <Reveal>
         {skillRows.map(({ title, icons, summary }) => (
           <div className="row" key={title}>
