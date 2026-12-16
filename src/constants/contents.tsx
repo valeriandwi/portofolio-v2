@@ -30,9 +30,8 @@ export const navLinks = [
 ];
 
 export const heroStats = [
-  { value: "6+", label: "Years building for the web" },
-  // Live today: Hiraka POS, Bloop & Beans and the two cattery sites (all linked under Projects).
-  { value: "4", label: "Own products shipped and live" },
+  { value: "6+", label: "Years professional", dark: true },
+  { value: "4", label: "Own products live", dark: false },
 ];
 
 export const ownership = [
