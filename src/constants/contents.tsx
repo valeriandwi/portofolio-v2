@@ -223,6 +223,25 @@ export const sideProjects: SideProject[] = [
     },
   },
   {
+    label: "Fullstack",
+    title: "Bloop & Beans",
+    description:
+      "Custom pet portrait and keychain shop. Customers order and pay online and approve a sketch on WhatsApp. The owner runs products, orders, inventory, invoices and profit from an admin.",
+    stack: [
+      { icon: "nextdotjs", label: "Next.js" },
+      { icon: "go", label: "Go" },
+      { icon: "postgresql", label: "PostgreSQL" },
+      { icon: "docker", label: "Docker" },
+    ],
+    image: {
+      src: "/work/bloop-beans.webp",
+      alt: "Bloop & Beans hero with a hand-painted pet portrait sticker",
+      width: 783,
+      height: 833,
+    },
+    link: { href: "https://bloopbeans.my.id", label: "Visit site" },
+  },
+  {
     label: "Machine learning",
     title: "Emotion Recognition",
     description:

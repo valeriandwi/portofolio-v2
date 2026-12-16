@@ -15,7 +15,8 @@ export type IconName =
   | "python"
   | "docker"
   | "vite"
-  | "fastify";
+  | "fastify"
+  | "go";
 
 export interface StackItem {
   icon: IconName;
