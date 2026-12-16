@@ -8,7 +8,7 @@ import {
 
 export const profile = {
   name: "Valerian Dwi Purnomo",
-  role: "Software Engineer",
+  role: "Frontend Developer",
   location: "Jakarta, Indonesia",
   email: "valerian.dwi.p@gmail.com",
   availability: "Open to new roles",
@@ -30,9 +30,8 @@ export const navLinks = [
 ];
 
 export const heroStats = [
-  { value: "6+", label: "Years building for the web" },
-  // Live today: Hiraka POS, Bloop & Beans and the two cattery sites (all linked under Projects).
-  { value: "4", label: "Own products shipped and live" },
+  { value: "6+", label: "Years building for the web", dark: true },
+  { value: "4", label: "Companies, from FMCG to insurance", dark: false },
 ];
 
 export const ownership = [
