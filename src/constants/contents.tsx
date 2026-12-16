@@ -102,8 +102,7 @@ export interface FeaturedWork {
   title: string;
   stack: StackItem[];
   tags: string[];
-  /** No screenshot yet: the card shows a neutral placeholder block in the same frame. */
-  shot?: ImageAsset;
+  shot?: ImageAsset & { illustrative?: boolean };
   description: string;
   result: string;
 }
@@ -121,7 +120,13 @@ export const featuredWorks: FeaturedWork[] = [
       { icon: "docker", label: "Docker" },
     ],
     tags: ["Code review", "UAT"],
-    // TODO(owner): add a screenshot (public/work/pasarpolis.webp) if one can be shown.
+    shot: {
+      src: "/work/pasarpolis.webp",
+      alt: "Illustrative insurance claims dashboard (recreated with sample data; the real app is internal)",
+      width: 1628,
+      height: 960,
+      illustrative: true,
+    },
     description:
       "Helped initiate and build the platform replacing the existing CARE Insurance system.",
     result:
@@ -176,7 +181,13 @@ export const featuredWorks: FeaturedWork[] = [
       { icon: "javascript", label: "JavaScript" },
     ],
     tags: ["KPI and HR dashboards", "Helpdesk", "Team training"],
-    // TODO(owner): add a screenshot (public/work/mayora.webp) if one can be shown.
+    shot: {
+      src: "/work/mayora.webp",
+      alt: "Illustrative KPI and helpdesk dashboard (recreated with sample data; the real app is internal)",
+      width: 1628,
+      height: 960,
+      illustrative: true,
+    },
     description:
       "Built company portals and KPI, HR, Sales and Helpdesk dashboards.",
     result:
