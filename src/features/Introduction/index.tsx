@@ -33,7 +33,7 @@ const Introduction = () => {
           </span>
         </h1>
         <p className="hero__sub">
-          Frontend Developer building enterprise-scale React and Next.js
+          Software Engineer building enterprise-scale React and Next.js
           applications, from dashboards to customer platforms.
         </p>
         <div className="hero__cta">

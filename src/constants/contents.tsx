@@ -8,7 +8,7 @@ import {
 
 export const profile = {
   name: "Valerian Dwi Purnomo",
-  role: "Frontend Developer",
+  role: "Software Engineer",
   location: "Jakarta, Indonesia",
   email: "valerian.dwi.p@gmail.com",
   availability: "Open to new roles",
