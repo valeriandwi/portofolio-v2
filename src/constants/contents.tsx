@@ -212,6 +212,7 @@ export const sideProjects: SideProject[] = [
       { icon: "go", label: "Go" },
       { icon: "postgresql", label: "PostgreSQL" },
       { icon: "docker", label: "Docker" },
+      { icon: "sentry", label: "Sentry" },
     ],
     image: {
       src: "/work/bloop-beans.webp",
