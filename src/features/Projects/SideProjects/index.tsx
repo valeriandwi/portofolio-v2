@@ -12,13 +12,16 @@ const SideProjects = () => {
         {sideProjects.map(
           ({ label, title, description, stack, image, links }) => (
             <article className="sp" key={title}>
-              <div className="sp__media">
+              <div
+                className="sp__media"
+                data-credited={image.credit ? "" : undefined}
+              >
                 <Image
                   src={image.src}
                   alt={image.alt}
                   width={image.width}
                   height={image.height}
-                  sizes="(max-width: 820px) 100vw, 40vw"
+                  sizes="(max-width: 820px) 100vw, 50vw"
                   style={
                     image.position
                       ? { objectPosition: image.position }
@@ -26,6 +29,9 @@ const SideProjects = () => {
                   }
                 />
               </div>
+              {image.credit && (
+                <small className="sp__credit">{image.credit}</small>
+              )}
               <div className="sp__text">
                 <span className="label">{label}</span>
                 <h3>{title}</h3>

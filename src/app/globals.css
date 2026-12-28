@@ -294,7 +294,8 @@ body {
 .sp { grid-column: span 3; display: flex; flex-direction: column; border-radius: 10px; overflow: hidden; background: var(--ink-2); }
 .sp__media { aspect-ratio: 16 / 10; overflow: hidden; background: var(--ink-3); }
 .sp__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; transition: transform 0.6s; }
-.sp:hover .sp__media img { transform: scale(1.04); }
+.sp:hover .sp__media:not([data-credited]) img { transform: scale(1.04); }
+.sp__credit { padding: 6px 22px 0; color: var(--muted); font-size: 13px; }
 .sp__text { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 22px; }
 .sp h3 { font-size: clamp(24px, 2.2vw, 32px); line-height: 1.05; letter-spacing: -0.03em; font-weight: 600; }
 .sp p { color: #cfc9c2; font-size: 16px; }

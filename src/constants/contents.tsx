@@ -197,11 +197,34 @@ export interface SideProject {
   title: string;
   description: string;
   stack: StackItem[];
-  image: ImageAsset & { position?: string };
+  image: ImageAsset & { position?: string; credit?: string };
   links: { href: string; label: string }[];
 }
 
 export const sideProjects: SideProject[] = [
+  {
+    label: "Website",
+    title: "Bandung Traffic",
+    description:
+      "Maps traffic across Greater Bandung using public CCTV feeds to count vehicles and estimate congestion.",
+    stack: [
+      { icon: "python", label: "Python" },
+      { label: "OpenCV" },
+      { label: "ONNX Runtime" },
+      { label: "MapLibre GL JS" },
+    ],
+    image: {
+      src: "/work/bandung-traffic.webp",
+      alt: "Bandung traffic map with color-coded CCTV camera markers and road congestion",
+      width: 1280,
+      height: 800,
+      credit: "OpenFreeMap · © OpenMapTiles · Data from OpenStreetMap contributors",
+    },
+    links: [
+      { href: "https://bandungtraffic.valeriandwi.my.id/", label: "Visit site" },
+      { href: "https://github.com/valeriandwi/bandung-traffic", label: "View source" },
+    ],
+  },
   {
     label: "Founder",
     title: "Bloop & Beans",
@@ -274,29 +297,6 @@ export const sideProjects: SideProject[] = [
       height: 555,
     },
     links: [{ href: "https://cendanaduacats.id/", label: "Visit site" }],
-  },
-  {
-    label: "Website",
-    title: "Bandung Traffic",
-    description:
-      "Maps traffic across Greater Bandung using public CCTV feeds to count vehicles and estimate congestion.",
-    stack: [
-      { icon: "python", label: "Python" },
-      { label: "OpenCV" },
-      { label: "ONNX Runtime" },
-      { label: "MapLibre GL JS" },
-    ],
-    image: {
-      src: "/work/bandung-traffic.png",
-      alt: "",
-      width: 512,
-      height: 512,
-      position: "50% 50%",
-    },
-    links: [
-      { href: "https://bandungtraffic.valeriandwi.my.id/", label: "Visit site" },
-      { href: "https://github.com/valeriandwi/bandung-traffic", label: "View source" },
-    ],
   },
 ];
 
