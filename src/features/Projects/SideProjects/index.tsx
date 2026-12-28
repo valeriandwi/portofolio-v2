@@ -10,15 +10,18 @@ const SideProjects = () => {
       <SectionLabel n={4}>Side Projects</SectionLabel>
       <Reveal className="side__grid">
         {sideProjects.map(
-          ({ label, title, description, stack, image, link }) => (
+          ({ label, title, description, stack, image, links }) => (
             <article className="sp" key={title}>
-              <div className="sp__media">
+              <div
+                className="sp__media"
+                data-credited={image.credit ? "" : undefined}
+              >
                 <Image
                   src={image.src}
                   alt={image.alt}
                   width={image.width}
                   height={image.height}
-                  sizes="(max-width: 820px) 100vw, 40vw"
+                  sizes="(max-width: 820px) 100vw, 50vw"
                   style={
                     image.position
                       ? { objectPosition: image.position }
@@ -26,21 +29,27 @@ const SideProjects = () => {
                   }
                 />
               </div>
+              {image.credit && (
+                <small className="sp__credit">{image.credit}</small>
+              )}
               <div className="sp__text">
                 <span className="label">{label}</span>
                 <h3>{title}</h3>
                 <p>{description}</p>
                 <StackList items={stack} />
-                {link && (
-                  <a
-                    className="sp__link"
-                    href={link.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {link.label} <ArrowUpRight />
-                  </a>
-                )}
+                <div className="sp__links">
+                  {links.map(({ href, label }) => (
+                    <a
+                      key={href}
+                      className="sp__link"
+                      href={href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {label} <ArrowUpRight />
+                    </a>
+                  ))}
+                </div>
               </div>
             </article>
           )

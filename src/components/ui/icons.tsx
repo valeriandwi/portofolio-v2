@@ -20,7 +20,7 @@ export type IconName =
   | "sentry";
 
 export interface StackItem {
-  icon: IconName;
+  icon?: IconName;
   label: string;
 }
 
@@ -40,7 +40,7 @@ export function StackList({ items }: { items: StackItem[] }) {
     <ul className="stack" aria-label="Tech stack">
       {items.map(({ icon, label }) => (
         <li key={label}>
-          <TechIcon name={icon} />
+          {icon && <TechIcon name={icon} />}
           {label}
         </li>
       ))}

@@ -197,11 +197,34 @@ export interface SideProject {
   title: string;
   description: string;
   stack: StackItem[];
-  image: ImageAsset & { position?: string };
-  link?: { href: string; label: string };
+  image: ImageAsset & { position?: string; credit?: string };
+  links: { href: string; label: string }[];
 }
 
 export const sideProjects: SideProject[] = [
+  {
+    label: "Website",
+    title: "Bandung Traffic",
+    description:
+      "Maps traffic across Greater Bandung using public CCTV feeds to count vehicles and estimate congestion.",
+    stack: [
+      { icon: "python", label: "Python" },
+      { label: "OpenCV" },
+      { label: "ONNX Runtime" },
+      { label: "MapLibre GL JS" },
+    ],
+    image: {
+      src: "/work/bandung-traffic.webp?v=2",
+      alt: "3D traffic map around Gedung Sate with a panel listing nearby CCTV cameras",
+      width: 1280,
+      height: 642,
+      credit: "OpenFreeMap · © OpenMapTiles · Data from OpenStreetMap contributors",
+    },
+    links: [
+      { href: "https://bandungtraffic.valeriandwi.my.id/", label: "Visit site" },
+      { href: "https://github.com/valeriandwi/bandung-traffic", label: "View source" },
+    ],
+  },
   {
     label: "Founder",
     title: "Bloop & Beans",
@@ -220,7 +243,7 @@ export const sideProjects: SideProject[] = [
       width: 1440,
       height: 900,
     },
-    link: { href: "https://bloopbeans.my.id", label: "Visit site" },
+    links: [{ href: "https://bloopbeans.my.id", label: "Visit site" }],
   },
   {
     label: "Tech Lead",
@@ -240,10 +263,12 @@ export const sideProjects: SideProject[] = [
       height: 902,
       position: "50% 50%",
     },
-    link: {
-      href: "https://play.google.com/store/apps/details?id=com.hiraka.pos&hl=en",
-      label: "Google Play",
-    },
+    links: [
+      {
+        href: "https://play.google.com/store/apps/details?id=com.hiraka.pos&hl=en",
+        label: "Google Play",
+      },
+    ],
   },
   {
     label: "Website",
@@ -257,7 +282,7 @@ export const sideProjects: SideProject[] = [
       width: 1200,
       height: 607,
     },
-    link: { href: "https://lavegas-cattery.vercel.app/", label: "Visit site" },
+    links: [{ href: "https://lavegas-cattery.vercel.app/", label: "Visit site" }],
   },
   {
     label: "Website",
@@ -271,7 +296,7 @@ export const sideProjects: SideProject[] = [
       width: 800,
       height: 555,
     },
-    link: { href: "https://cendanaduacats.id/", label: "Visit site" },
+    links: [{ href: "https://cendanaduacats.id/", label: "Visit site" }],
   },
 ];
 
