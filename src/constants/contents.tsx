@@ -214,10 +214,10 @@ export const sideProjects: SideProject[] = [
       { label: "MapLibre GL JS" },
     ],
     image: {
-      src: "/work/bandung-traffic.webp",
-      alt: "Bandung traffic map with color-coded CCTV camera markers and road congestion",
+      src: "/work/bandung-traffic.webp?v=2",
+      alt: "3D traffic map around Gedung Sate with a panel listing nearby CCTV cameras",
       width: 1280,
-      height: 800,
+      height: 642,
       credit: "OpenFreeMap · © OpenMapTiles · Data from OpenStreetMap contributors",
     },
     links: [
