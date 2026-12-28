@@ -300,6 +300,7 @@ body {
 .sp p { color: #cfc9c2; font-size: 16px; }
 .sp .stack { margin: 8px 0 4px; }
 .sp__text .label { color: var(--accent); font-weight: 600; }
+.sp__links { display: flex; flex-wrap: wrap; column-gap: 16px; }
 .sp__link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; font-size: 16px; }
 .sp__link:hover { color: var(--accent); }
 

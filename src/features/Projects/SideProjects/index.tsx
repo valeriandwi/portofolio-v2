@@ -10,7 +10,7 @@ const SideProjects = () => {
       <SectionLabel n={4}>Side Projects</SectionLabel>
       <Reveal className="side__grid">
         {sideProjects.map(
-          ({ label, title, description, stack, image, link }) => (
+          ({ label, title, description, stack, image, links }) => (
             <article className="sp" key={title}>
               <div className="sp__media">
                 <Image
@@ -31,16 +31,19 @@ const SideProjects = () => {
                 <h3>{title}</h3>
                 <p>{description}</p>
                 <StackList items={stack} />
-                {link && (
-                  <a
-                    className="sp__link"
-                    href={link.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {link.label} <ArrowUpRight />
-                  </a>
-                )}
+                <div className="sp__links">
+                  {links.map(({ href, label }) => (
+                    <a
+                      key={href}
+                      className="sp__link"
+                      href={href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {label} <ArrowUpRight />
+                    </a>
+                  ))}
+                </div>
               </div>
             </article>
           )
